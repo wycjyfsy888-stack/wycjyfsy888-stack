@@ -83,7 +83,7 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 | :--- | :---: | :--- |
 | [**`OptiVis-Toolkit`**](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) | `v2.1.0` | End-to-end Python mathematical modeling, global sensitivity & *Nature/Science*-grade scientific plotting toolkit (49 pytest passing). |
 | [**`algo-core-kit`**](https://github.com/wycjyfsy888-stack/algo-core-kit) | `v0.1.0` | Pure-NumPy unified API for 2D grid path planning (`A*`, `Informed RRT*`) & continuous black-box optimization (`SA`, `PSO`) with multi-seed CSV benchmarks (29 pytest passing). |
-| [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` | Zero-dependency GitHub CLI tool that scores and filters unclaimed, high-merge-probability OSS issues and detects PR-restricted repositories (23 pytest passing). |
+| [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` | Zero-dependency GitHub CLI tool that scores and filters unclaimed, high-merge-probability OSS issues and detects PR-restricted repositories (26 pytest passing). |
 | [**`linear-algebra-review`**](https://github.com/wycjyfsy888-stack/linear-algebra-review) · [**`calc-a1-review`**](https://github.com/wycjyfsy888-stack/calc-a1-review) | `Pages` | Interactive mathematics visualization hubs featuring live 2D/3D animations and randomized exam labs deployed on GitHub Pages. |
 
 ---
