@@ -1,72 +1,106 @@
 <div align="center">
 
-# wycjyfsy888-stack
+# Far (`wycjyfsy888-stack`)
 
-**Algorithms & Mathematical Modeling · Automated Scientific Visualization · Open-Source Contributor**  
-**算法与数学建模 · 自动化科研可视化 · 开源贡献者**
+**Scientific Computing · Mathematical Modeling & Optimization · Open-Source Contributor**  
+**科学计算与算法工程 · 数学建模与顶刊可视化 · 国际主流 Python 开源贡献者**
 
 [![GitHub](https://img.shields.io/badge/GitHub-wycjyfsy888--stack-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wycjyfsy888-stack)
-[![Featured](https://img.shields.io/badge/Featured-OptiVis--Toolkit-00A087?style=flat-square&logo=python&logoColor=white)](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit)
-[![Open Source](https://img.shields.io/badge/OSS-NetworkX%20%7C%20SymPy-3C5488?style=flat-square)](#open-source-contributions--开源贡献)
+[![OptiVis-Toolkit](https://img.shields.io/badge/Flagship-OptiVis--Toolkit%20v2.1.0-00A087?style=flat-square&logo=python&logoColor=white)](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit)
+[![NetworkX Merged](https://img.shields.io/badge/NetworkX-PR%20%239086%20Merged-6F42C1?style=flat-square)](https://github.com/networkx/networkx/pull/9086)
+[![Active OSS](https://img.shields.io/badge/OSS-SymPy%20%7C%20Xarray%20%7C%20Optuna-3C5488?style=flat-square)](#open-source-contributions--国际开源贡献)
 
 </div>
 
 ---
 
-### About / 简介
+### About / 个人简介
 
-Focused on algorithmic problem solving, quantitative mathematical modeling, and automated publication-grade scientific visualization workflows. Active contributor to core Python scientific computing libraries.
+Building reproducible scientific computing toolkits, optimization & path-planning benchmarks, and publication-grade visualization workflows in Python. Active open-source contributor across the PyData and scientific Python ecosystem (**NetworkX**, **SymPy**, **Xarray**, **Optuna**).
 
-专注算法工程、数学建模（MCM/ICM）与自动化科研级数据可视化工作流，持续参与国际主流 Python 科学计算开源库的代码与测试贡献。
+专注 Python 科学计算、多目标优化与路径规划算法工程，以及 *Nature / Science* 级自动化科研可视化工作流；持续向国际核心科学计算与优化开源库（**NetworkX · SymPy · Xarray · Optuna**）贡献代码、文档与回归测试。
 
 ---
 
-### Featured Project / 核心原创代表作
+<a id="open-source-contributions--国际开源贡献"></a>
+### Open-Source Contributions / 国际开源贡献
 
-#### [`OptiVis-Toolkit`](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) — Scientific Modeling & Top-Journal Visualization Engine
-> A modular Python toolkit integrating heuristic & pathfinding optimization (`SA` / `GA` / `PSO` / `A*` / `Dijkstra`), multi-criteria decision analysis (`Entropy-TOPSIS` / `AHP` / `GRA` / `Sensitivity`), and *Nature/Science*-style 300-DPI scientific plotting & dynamic GIF generation.  
-> 集成启发式与路径规划算法、多准则综合评价与 *Nature/Science* 级 300-DPI 科研可视化及动态 GIF 导出的一站式 Python 工具箱（含 35 项 `pytest` 全通过测试套件）。
+| Ecosystem / Repository | Pull Request | Status | Technical Focus / 核心技术贡献 |
+| :--- | :---: | :---: | :--- |
+| [**`networkx/networkx`**](https://github.com/networkx/networkx) *(17k+ ★)* | [**`#9086`**](https://github.com/networkx/networkx/pull/9086) | ![Merged](https://img.shields.io/badge/Merged-6F42C1?style=flat-square) | **Graph Isomorphism & MultiGraph Monomorphism** — Clarified `categorical_multiedge_match` semantics, added `collections.Counter` multiset-containment doctests & regression tests (fixes `#7758`). |
+| [**`sympy/sympy`**](https://github.com/sympy/sympy) *(15k+ ★)* | [**`#31655`**](https://github.com/sympy/sympy/pull/31655) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Symbolic Geometry Parameterization** — Added `Polygon.arbitrary_point(..., by='side')` for radical-free segment parameterization and fixed `polygon_dummy` collision regression (ref `#12613`). |
+| [**`pydata/xarray`**](https://github.com/pydata/xarray) *(PyData)* | [**`#12045`**](https://github.com/pydata/xarray/pull/12045) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Array API / Duck-Array Arithmetic** — Dispatched standard ufuncs via Python `operator` in `SupportsArithmetic.__array_ufunc__` to preserve JAX / duck-array precedence (ref `#9952`). |
+| [**`pydata/xarray`**](https://github.com/pydata/xarray) *(PyData)* | [**`#12209`**](https://github.com/pydata/xarray/pull/12209) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **API Documentation & Doctests** — Added doctest-verified usage examples to `DataArray.rename` covering array, dimension, and combined renaming patterns (ref `#5816`). |
+| [**`optuna/optuna`**](https://github.com/optuna/optuna) *(15k+ ★)* | [**`#7020`**](https://github.com/optuna/optuna/pull/7020) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Hyperparameter Optimization Diagnostics** — Authored official FAQ & runnable callback recipe detecting unrecognized `enqueue_trial` parameters via `fixed_params` (ref `#6901`). |
+
+---
+
+### Flagship Original Project / 核心原创代表作
+
+#### [`OptiVis-Toolkit`](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) (`v2.1.0`) — Scientific Modeling & Top-Journal Visualization Engine
+> Modular Python toolkit uniting **Optimization** (`NSGA-II`, `PSO`, `GA`, `SA`, `A*`, `Dijkstra`), **Modeling & Sensitivity** (coupled `ODE` uncertainty ensembles, leakage-free `TimeSeriesSplit` forecasting, pure-NumPy `Shapley` attribution, centered `Saltelli–Sobol` global sensitivity, `AHP` / `Entropy-TOPSIS` / `GRA`), **LaTeX `booktabs` export**, and *Nature/Science*-style **300-DPI PNG + Vector PDF + GIF** rendering (**49 passing `pytest` tests**).
 
 <table>
   <tr>
-    <td align="center" width="52%">
+    <td align="center" width="50%">
       <a href="https://github.com/wycjyfsy888-stack/OptiVis-Toolkit">
         <img src="https://raw.githubusercontent.com/wycjyfsy888-stack/OptiVis-Toolkit/main/assets/gallery/06_pathfinding_astar_vs_dijkstra.gif" alt="Dijkstra vs A* Grid Pathfinding Animation" width="100%"/>
       </a>
       <br/>
-      <sub><b>Dijkstra vs. A* Pathfinding Dynamics</b> · 3.38× fewer expanded nodes with identical optimal cost</sub>
+      <sub><b>Dijkstra vs. A* Pathfinding Dynamics</b> · 3.38× fewer expanded nodes at identical optimal cost</sub>
     </td>
-    <td align="center" width="48%">
+    <td align="center" width="50%">
+      <a href="https://github.com/wycjyfsy888-stack/OptiVis-Toolkit">
+        <img src="https://raw.githubusercontent.com/wycjyfsy888-stack/OptiVis-Toolkit/main/assets/gallery/08_pareto_nsga2.png" alt="NSGA-II Multi-Objective Pareto Frontier and Hypervolume" width="100%"/>
+      </a>
+      <br/>
+      <sub><b>NSGA-II Multi-Objective Pareto Front &amp; Knee Optimum</b> · 300-DPI Nature Style</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://github.com/wycjyfsy888-stack/OptiVis-Toolkit">
         <img src="https://raw.githubusercontent.com/wycjyfsy888-stack/OptiVis-Toolkit/main/assets/gallery/02_convergence_comparison.png" alt="PSO vs GA vs SA 95% CI Convergence Comparison" width="100%"/>
       </a>
       <br/>
-      <sub><b>Multi-Algorithm Convergence (95% CI + Tail Zoom)</b> · 300-DPI Nature Palette</sub>
+      <sub><b>Multi-Algorithm Convergence (95% CI + Tail Zoom)</b> · PSO / GA / SA Benchmark</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/wycjyfsy888-stack/OptiVis-Toolkit">
+        <img src="https://raw.githubusercontent.com/wycjyfsy888-stack/OptiVis-Toolkit/main/assets/gallery/11_shap_explainability.png" alt="Model-Agnostic Shapley Global Bar and Beeswarm" width="100%"/>
+      </a>
+      <br/>
+      <sub><b>Pure-NumPy Shapley Attribution (Bar + Beeswarm)</b> · Zero C-Extension Dependency</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-<a id="open-source-contributions--开源贡献"></a>
-### Open Source Contributions / 开源贡献
+### Selected Repositories / 精选原创仓库
 
-| Repository | Pull Request | Technical Focus / 贡献方向 |
+| Repository | Release | Description / 项目简介 |
 | :--- | :---: | :--- |
-| [**`networkx/networkx`**](https://github.com/networkx/networkx) | [**`#9086`**](https://github.com/networkx/networkx/pull/9086) | **Graph Isomorphism & MultiGraph Subgraph Monomorphism** — Clarified `categorical_multiedge_match` semantics, added `collections.Counter` multiset-containment doctests and regression tests (ref `#7758`).<br/>图同构匹配与多重图子图单同态：完善平行边属性匹配文档、多重集包含可执行示例与防回归单测。 |
-| [**`sympy/sympy`**](https://github.com/sympy/sympy) | [**`#31655`**](https://github.com/sympy/sympy/pull/31655) | **Symbolic Geometry Parameterization** — Implemented segment-based `Polygon.arbitrary_point(..., by='side')` parameterization with symbolic/numeric validation and full boundary test coverage (ref `#12613`).<br/>符号几何参数化：实现多边形按边序号参数化接口、符号/实数合法性校验与边界用例覆盖。 |
+| [**`OptiVis-Toolkit`**](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) | `v2.1.0` | End-to-end Python mathematical modeling, global sensitivity & *Nature/Science*-grade scientific plotting toolkit (49 pytest passing). |
+| [**`algo-core-kit`**](https://github.com/wycjyfsy888-stack/algo-core-kit) | `v0.1.0` | Pure-NumPy unified API for 2D grid path planning (`A*`, `Informed RRT*`) & continuous black-box optimization (`SA`, `PSO`) with multi-seed CSV benchmarks (29 pytest passing). |
+| [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` | Zero-dependency GitHub CLI tool that scores and filters unclaimed, high-merge-probability OSS issues and detects PR-restricted repositories (23 pytest passing). |
+| [**`linear-algebra-review`**](https://github.com/wycjyfsy888-stack/linear-algebra-review) · [**`calc-a1-review`**](https://github.com/wycjyfsy888-stack/calc-a1-review) | `Pages` | Interactive mathematics visualization hubs featuring live 2D/3D animations and randomized exam labs deployed on GitHub Pages. |
 
 ---
 
-### Tech Stack / 技术栈
+### Core Stack / 技术栈
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white" alt="SymPy"/>
   <img src="https://img.shields.io/badge/NetworkX-2B5B84?style=flat-square" alt="NetworkX"/>
+  <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white" alt="SymPy"/>
+  <img src="https://img.shields.io/badge/Xarray-006B8F?style=flat-square" alt="Xarray"/>
+  <img src="https://img.shields.io/badge/Optuna-0055A4?style=flat-square" alt="Optuna"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX"/>
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
