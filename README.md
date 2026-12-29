@@ -6,6 +6,7 @@
 **科学计算与算法工程 · 数学建模与顶刊可视化 · 国际主流 Python 开源贡献者**
 
 [![GitHub](https://img.shields.io/badge/GitHub-wycjyfsy888--stack-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wycjyfsy888-stack)
+[![figgate](https://img.shields.io/badge/Flagship-figgate%20v1.0.0-E11D48?style=flat-square&logo=python&logoColor=white)](https://github.com/wycjyfsy888-stack/figgate)
 [![OptiVis-Toolkit](https://img.shields.io/badge/Flagship-OptiVis--Toolkit%20v2.1.0-00A087?style=flat-square&logo=python&logoColor=white)](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit)
 [![NetworkX Merged](https://img.shields.io/badge/NetworkX-PR%20%239086%20Merged-6F42C1?style=flat-square)](https://github.com/networkx/networkx/pull/9086)
 [![Active OSS](https://img.shields.io/badge/OSS-SymPy%20%7C%20Xarray%20%7C%20Optuna-3C5488?style=flat-square)](#open-source-contributions--国际开源贡献)
@@ -36,7 +37,16 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 
 ---
 
-### Flagship Original Project / 核心原创代表作
+### Flagship Original Projects / 核心原创代表作
+
+#### [`figgate`](https://github.com/wycjyfsy888-stack/figgate) (`v1.0.0`) — Zero-Execution Publication Figure Linter, `JOURNAL.md` Spec Library & Visual Self-Healing MCP/Skill
+> Deterministic quality gate for **Nature, Science, IEEE, NeurIPS, Cell & PNAS** figures across **Python, R (`ggplot2`), MATLAB & Origin** — statically audits exported PDF/SVG/PNG in ~120 ms for Type-3 bitmap fonts, scaled printed typography, legend/text bbox collisions, and **Machado (2009) CVD + CIEDE2000 (`ΔE2000`)**, emitting numbered red-box overlays & native MCP tools for 6 coding agents (**GitHub Actions CI · zero-code execution**).
+
+<p align="center">
+  <a href="https://github.com/wycjyfsy888-stack/figgate">
+    <img src="https://raw.githubusercontent.com/wycjyfsy888-stack/figgate/main/assets/hero_before_after.png" alt="figgate Before (DESK REJECT) vs After (NATURE READY)" width="100%"/>
+  </a>
+</p>
 
 #### [`OptiVis-Toolkit`](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) (`v2.1.0`) — Scientific Modeling & Top-Journal Visualization Engine · [Live Showcase](https://wycjyfsy888-stack.github.io/OptiVis-Toolkit/)
 > Modular Python toolkit uniting **Optimization** (`NSGA-II`, `PSO`, `GA`, `SA`, `A*`, `Dijkstra`), **Modeling & Sensitivity** (coupled `ODE` uncertainty ensembles, leakage-free `TimeSeriesSplit` forecasting, pure-NumPy `Shapley` attribution, centered `Saltelli–Sobol` global sensitivity, `AHP` / `Entropy-TOPSIS` / `GRA`), **LaTeX `booktabs` export**, and *Nature/Science*-style **300-DPI PNG + Vector PDF + GIF** rendering (**GitHub Actions CI passing · 49 `pytest` tests**).
@@ -82,6 +92,7 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 
 | Repository | Release | Description / 项目简介 |
 | :--- | :---: | :--- |
+| [**`figgate`**](https://github.com/wycjyfsy888-stack/figgate) | `v1.0.0` · `MCP` · `CI` | Zero-execution PDF/SVG/PNG publication figure linter, `JOURNAL.md` spec library & red-box visual self-healing MCP/Skill for Nature/Science/IEEE/NeurIPS/Cell/PNAS. |
 | [**`OptiVis-Toolkit`**](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) | `v2.1.0` · `Pages` | End-to-end Python mathematical modeling, global sensitivity & *Nature/Science*-grade scientific plotting toolkit ([Live Gallery](https://wycjyfsy888-stack.github.io/OptiVis-Toolkit/) · 49 pytest CI passing). |
 | [**`algo-core-kit`**](https://github.com/wycjyfsy888-stack/algo-core-kit) | `v0.1.0` · `CI` | Pure-NumPy unified API for 2D grid path planning (`A*`, `Informed RRT*`) & continuous black-box optimization (`SA`, `PSO`) with multi-seed CSV benchmarks (29 pytest CI passing). |
 | [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` · `CI` | Zero-dependency GitHub CLI tool that scores and filters unclaimed, high-merge-probability OSS issues and detects PR-restricted repositories (27 pytest CI passing). |
