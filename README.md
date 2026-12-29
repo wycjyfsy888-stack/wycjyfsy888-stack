@@ -31,14 +31,15 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 | [**`sympy/sympy`**](https://github.com/sympy/sympy) *(15k+ ★)* | [**`#31655`**](https://github.com/sympy/sympy/pull/31655) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Symbolic Geometry Parameterization** — Added `Polygon.arbitrary_point(..., by='side')` for radical-free segment parameterization and fixed `polygon_dummy` collision regression (ref `#12613`). |
 | [**`pydata/xarray`**](https://github.com/pydata/xarray) *(PyData)* | [**`#12045`**](https://github.com/pydata/xarray/pull/12045) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Array API / Duck-Array Arithmetic** — Dispatched standard ufuncs via Python `operator` in `SupportsArithmetic.__array_ufunc__` to preserve JAX / duck-array precedence (ref `#9952`). |
 | [**`pydata/xarray`**](https://github.com/pydata/xarray) *(PyData)* | [**`#12209`**](https://github.com/pydata/xarray/pull/12209) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **API Documentation & Doctests** — Added doctest-verified usage examples to `DataArray.rename` covering array, dimension, and combined renaming patterns (ref `#5816`). |
+| [**`pydata/xarray`**](https://github.com/pydata/xarray) *(PyData)* | [**`#12214`**](https://github.com/pydata/xarray/pull/12214) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Indexing Documentation** — Added method-specific value-assignment warnings and verified `dict`/`.loc` examples across `DataArray`/`Dataset` `isel` and `sel` (ref `#9869`). |
 | [**`optuna/optuna`**](https://github.com/optuna/optuna) *(15k+ ★)* | [**`#7020`**](https://github.com/optuna/optuna/pull/7020) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Hyperparameter Optimization Diagnostics** — Authored official FAQ & runnable callback recipe detecting unrecognized `enqueue_trial` parameters via `fixed_params` (ref `#6901`). |
 
 ---
 
 ### Flagship Original Project / 核心原创代表作
 
-#### [`OptiVis-Toolkit`](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) (`v2.1.0`) — Scientific Modeling & Top-Journal Visualization Engine
-> Modular Python toolkit uniting **Optimization** (`NSGA-II`, `PSO`, `GA`, `SA`, `A*`, `Dijkstra`), **Modeling & Sensitivity** (coupled `ODE` uncertainty ensembles, leakage-free `TimeSeriesSplit` forecasting, pure-NumPy `Shapley` attribution, centered `Saltelli–Sobol` global sensitivity, `AHP` / `Entropy-TOPSIS` / `GRA`), **LaTeX `booktabs` export**, and *Nature/Science*-style **300-DPI PNG + Vector PDF + GIF** rendering (**49 passing `pytest` tests**).
+#### [`OptiVis-Toolkit`](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) (`v2.1.0`) — Scientific Modeling & Top-Journal Visualization Engine · [Live Showcase](https://wycjyfsy888-stack.github.io/OptiVis-Toolkit/)
+> Modular Python toolkit uniting **Optimization** (`NSGA-II`, `PSO`, `GA`, `SA`, `A*`, `Dijkstra`), **Modeling & Sensitivity** (coupled `ODE` uncertainty ensembles, leakage-free `TimeSeriesSplit` forecasting, pure-NumPy `Shapley` attribution, centered `Saltelli–Sobol` global sensitivity, `AHP` / `Entropy-TOPSIS` / `GRA`), **LaTeX `booktabs` export**, and *Nature/Science*-style **300-DPI PNG + Vector PDF + GIF** rendering (**GitHub Actions CI passing · 49 `pytest` tests**).
 
 <table>
   <tr>
@@ -81,9 +82,9 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 
 | Repository | Release | Description / 项目简介 |
 | :--- | :---: | :--- |
-| [**`OptiVis-Toolkit`**](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) | `v2.1.0` | End-to-end Python mathematical modeling, global sensitivity & *Nature/Science*-grade scientific plotting toolkit (49 pytest passing). |
-| [**`algo-core-kit`**](https://github.com/wycjyfsy888-stack/algo-core-kit) | `v0.1.0` | Pure-NumPy unified API for 2D grid path planning (`A*`, `Informed RRT*`) & continuous black-box optimization (`SA`, `PSO`) with multi-seed CSV benchmarks (29 pytest passing). |
-| [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` | Zero-dependency GitHub CLI tool that scores and filters unclaimed, high-merge-probability OSS issues and detects PR-restricted repositories (26 pytest passing). |
+| [**`OptiVis-Toolkit`**](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) | `v2.1.0` · `Pages` | End-to-end Python mathematical modeling, global sensitivity & *Nature/Science*-grade scientific plotting toolkit ([Live Gallery](https://wycjyfsy888-stack.github.io/OptiVis-Toolkit/) · 49 pytest CI passing). |
+| [**`algo-core-kit`**](https://github.com/wycjyfsy888-stack/algo-core-kit) | `v0.1.0` · `CI` | Pure-NumPy unified API for 2D grid path planning (`A*`, `Informed RRT*`) & continuous black-box optimization (`SA`, `PSO`) with multi-seed CSV benchmarks (29 pytest CI passing). |
+| [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` · `CI` | Zero-dependency GitHub CLI tool that scores and filters unclaimed, high-merge-probability OSS issues and detects PR-restricted repositories (27 pytest CI passing). |
 | [**`linear-algebra-review`**](https://github.com/wycjyfsy888-stack/linear-algebra-review) · [**`calc-a1-review`**](https://github.com/wycjyfsy888-stack/calc-a1-review) | `Pages` | Interactive mathematics visualization hubs featuring live 2D/3D animations and randomized exam labs deployed on GitHub Pages. |
 
 ---
