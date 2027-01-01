@@ -29,6 +29,8 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 | Ecosystem / Repository | Pull Request | Status | Technical Focus / 核心技术贡献 |
 | :--- | :---: | :---: | :--- |
 | [**`networkx/networkx`**](https://github.com/networkx/networkx) *(17k+ ★)* | [**`#9086`**](https://github.com/networkx/networkx/pull/9086) | ![Merged](https://img.shields.io/badge/Merged-6F42C1?style=flat-square) | **Graph Isomorphism & MultiGraph Monomorphism** — Clarified `categorical_multiedge_match` semantics, added `collections.Counter` multiset-containment doctests & regression tests (fixes `#7758`). |
+| [**`networkx/networkx`**](https://github.com/networkx/networkx) *(17k+ ★)* | [**`#9216`**](https://github.com/networkx/networkx/pull/9216) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Cycle Iteration Utilities** — Rewrote `nx.utils.pairwise(cyclic=True)` as a single-pass generator avoiding extra self-loops on already-closed cycles while preserving `[x]` and `None` semantics (closes `#9184`). |
+| [**`sympy/sympy`**](https://github.com/sympy/sympy) *(15k+ ★)* | [**`#32174`**](https://github.com/sympy/sympy/pull/32174) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Laplace Transform & Piecewise Bounds** — Fixed `_piecewise_to_heaviside` crashes on nested `Or`/`And`/`Eq`/`Ne`, symbolic multi-piece bounds, `a >= b` windows, and collapsed `piecewise_exclusive` outputs (ref `#32173`). |
 | [**`sympy/sympy`**](https://github.com/sympy/sympy) *(15k+ ★)* | [**`#31655`**](https://github.com/sympy/sympy/pull/31655) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Symbolic Geometry Parameterization** — Added `Polygon.arbitrary_point(..., by='side')` for radical-free segment parameterization and fixed `polygon_dummy` collision regression (ref `#12613`). |
 | [**`pydata/xarray`**](https://github.com/pydata/xarray) *(PyData)* | [**`#12045`**](https://github.com/pydata/xarray/pull/12045) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **Array API / Duck-Array Arithmetic** — Dispatched standard ufuncs via Python `operator` in `SupportsArithmetic.__array_ufunc__` to preserve JAX / duck-array precedence (ref `#9952`). |
 | [**`pydata/xarray`**](https://github.com/pydata/xarray) *(PyData)* | [**`#12209`**](https://github.com/pydata/xarray/pull/12209) | ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square) | **API Documentation & Doctests** — Added doctest-verified usage examples to `DataArray.rename` covering array, dimension, and combined renaming patterns (ref `#5816`). |
@@ -49,7 +51,7 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 </p>
 
 #### [`OptiVis-Toolkit`](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) (`v2.1.0`) — Scientific Modeling & Top-Journal Visualization Engine · [Live Showcase](https://wycjyfsy888-stack.github.io/OptiVis-Toolkit/)
-> Modular Python toolkit uniting **Optimization** (`NSGA-II`, `PSO`, `GA`, `SA`, `A*`, `Dijkstra`), **Modeling & Sensitivity** (coupled `ODE` uncertainty ensembles, leakage-free `TimeSeriesSplit` forecasting, pure-NumPy `Shapley` attribution, centered `Saltelli–Sobol` global sensitivity, `AHP` / `Entropy-TOPSIS` / `GRA`), **LaTeX `booktabs` export**, and *Nature/Science*-style **300-DPI PNG + Vector PDF + GIF** rendering (**GitHub Actions CI passing · 49 `pytest` tests**).
+> Modular Python toolkit uniting **Optimization** (`NSGA-II`, `PSO`, `GA`, `SA`, `A*`, `Dijkstra`), **Modeling & Sensitivity** (coupled `ODE` uncertainty ensembles, leakage-free `TimeSeriesSplit` forecasting, pure-NumPy `Shapley` attribution, centered `Saltelli–Sobol` global sensitivity, `AHP` / `Entropy-TOPSIS` / `GRA`), **LaTeX `booktabs` export**, and *Nature/Science*-style **300-DPI PNG + Vector PDF + GIF** rendering (**GitHub Actions CI passing · 50 `pytest` tests**).
 
 <table>
   <tr>
@@ -92,11 +94,10 @@ Building reproducible scientific computing toolkits, optimization & path-plannin
 
 | Repository | Release | Description / 项目简介 |
 | :--- | :---: | :--- |
-| [**`figgate`**](https://github.com/wycjyfsy888-stack/figgate) | `v1.0.0` · `MCP` · `CI` | Zero-execution PDF/SVG/PNG publication figure linter, `JOURNAL.md` spec library & red-box visual self-healing MCP/Skill for Nature/Science/IEEE/NeurIPS/Cell/PNAS. |
-| [**`OptiVis-Toolkit`**](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) | `v2.1.0` · `Pages` | End-to-end Python mathematical modeling, global sensitivity & *Nature/Science*-grade scientific plotting toolkit ([Live Gallery](https://wycjyfsy888-stack.github.io/OptiVis-Toolkit/) · 49 pytest CI passing). |
+| [**`figgate`**](https://github.com/wycjyfsy888-stack/figgate) | `v1.0.0` · `MCP` · `CI` | Zero-execution PDF/SVG/PNG publication figure linter, `JOURNAL.md` spec library & red-box visual self-healing MCP/Skill for Nature/Science/IEEE/NeurIPS/Cell/PNAS (16 pytest CI passing). |
+| [**`OptiVis-Toolkit`**](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit) | `v2.1.0` · `Pages` | End-to-end Python mathematical modeling, global sensitivity & *Nature/Science*-grade scientific plotting toolkit ([Live Gallery](https://wycjyfsy888-stack.github.io/OptiVis-Toolkit/) · 50 pytest CI passing). |
+| [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` · `Pages` | Zero-dependency GitHub CLI tool & daily auto-updated PyData issue radar ([Live Board](https://wycjyfsy888-stack.github.io/oss-issue-scout/) · 28 offline pytest CI passing). |
 | [**`algo-core-kit`**](https://github.com/wycjyfsy888-stack/algo-core-kit) | `v0.1.0` · `CI` | Pure-NumPy unified API for 2D grid path planning (`A*`, `Informed RRT*`) & continuous black-box optimization (`SA`, `PSO`) with multi-seed CSV benchmarks (29 pytest CI passing). |
-| [**`oss-issue-scout`**](https://github.com/wycjyfsy888-stack/oss-issue-scout) | `v1.0.0` · `CI` | Zero-dependency GitHub CLI tool that scores and filters unclaimed, high-merge-probability OSS issues and detects PR-restricted repositories (27 pytest CI passing). |
-| [**`linear-algebra-review`**](https://github.com/wycjyfsy888-stack/linear-algebra-review) · [**`calc-a1-review`**](https://github.com/wycjyfsy888-stack/calc-a1-review) | `Pages` | Interactive mathematics visualization hubs featuring live 2D/3D animations and randomized exam labs deployed on GitHub Pages. |
 
 ---
 
